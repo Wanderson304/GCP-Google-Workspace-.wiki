@@ -8,8 +8,6 @@
 [Guia definitivo do Adm  WORKSPACE - Console](https://www.youtube.com/watch?v=2XlCwFrr7H8&list=PLDLptuShZsMJhoCQJoY1ehwpURG3aVVKd) <br>
 [Formação Google Workspace]() - [[Curso já ta pago na Hotmart]] <br>
 
-[Google Workspace Administrator - formação Google]() 
-
 **Outros** 
 
 [Dicas Google Workspace](https://www.youtube.com/watch?v=hKymPqtRU2c&list=PLOOvsAKunHtBF_wvQdX6hBedkx-rQR81y&index=1) - [[Consultas]] <br>
