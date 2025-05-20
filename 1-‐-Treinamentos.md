@@ -2,7 +2,7 @@
 
 [Treinamento Google Workspace](https://www.youtube.com/watch?v=BKI3KbPTXmk) - OK <br>
 [O que é Google Admin Console? Google Workspace](https://www.youtube.com/watch?v=CKUsvfNW2YI) - OK <br>
-[Planos Google Workspace](https://www.youtube.com/playlist?list=PLOOvsAKunHtBfXYCIg4Rs5PDc0nHDNISq) - Aula 02 - ... <br>
+[Planos Google Workspace](https://www.youtube.com/playlist?list=PLOOvsAKunHtBfXYCIg4Rs5PDc0nHDNISq) - Aula 04 - ... <br>
 [Webinar Google Workspace, uma espetacular revolução no seu ambiente de trabalho](https://www.youtube.com/watch?v=Om4ijFOB-5A) <br>
 [Formação Google Workspace](https://www.youtube.com/watch?v=i8u5ghhvBrc&list=PLhxIxGmqaoUa8q3D4Nye9bHfh_vBy35Up) <br>
 [Guia definitivo do Adm  WORKSPACE - Console](https://www.youtube.com/watch?v=2XlCwFrr7H8&list=PLDLptuShZsMJhoCQJoY1ehwpURG3aVVKd) <br>
